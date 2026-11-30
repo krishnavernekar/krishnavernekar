@@ -139,8 +139,12 @@ The platform bridges real-world productivity and role-playing game mechanics, en
 
 ### AI-Powered Agricultural Information & Assistance Platform
 
+### 🎬 Project Demo
+
 <p align="center">
-  <img src="assets/rythuvaani.png" width="100%" alt="RythuVaani project preview"/>
+  <a href="https://www.youtube.com/watch?v=YUQT1U5pMTk">
+    <img src="https://img.youtube.com/vi/YUQT1U5pMTk/maxresdefault.jpg" width="100%" alt="TripRescue YouTube Demo"/>
+  </a>
 </p>
 
 RythuVaani is a farmer-focused mobile application initiative designed to make agricultural information and government schemes more accessible, initially targeting Karnataka.
