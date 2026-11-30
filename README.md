@@ -84,8 +84,8 @@ My interests span full-stack development, artificial intelligence, backend engin
 ### 🎬 Project Demo
 
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=YOUR_VIDEO_ID">
-    <img src="https://img.youtube.com/vi/YOUR_VIDEO_ID/maxresdefault.jpg" width="100%" alt="TripRescue YouTube Demo"/>
+  <a href="https://www.youtube.com/watch?v=G7bfW4nsogI">
+    <img src="https://img.youtube.com/vi/G7bfW4nsogI/maxresdefault.jpg" width="100%" alt="TripRescue YouTube Demo"/>
   </a>
 </p>
 
