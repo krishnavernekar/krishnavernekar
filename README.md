@@ -41,7 +41,7 @@ My interests span full-stack development, artificial intelligence, backend engin
 - Interested in software architecture, security, and scalable engineering.
 - Continuously strengthening my problem-solving and software development skills.
 
-**Academic Performance:** 9.68 CGPA | CS Department Scholarship Eligible
+**Academic Performance:** 9.68 CGPA 
 
 ---
 
