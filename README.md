@@ -81,8 +81,12 @@ My interests span full-stack development, artificial intelligence, backend engin
 
 ### Agentic AI-Powered Travel Disruption Recovery Platform
 
+### 🎬 Project Demo
+
 <p align="center">
-  <img src="assets/triprescue.png" width="100%" alt="TripRescue project preview"/>
+  <a href="https://www.youtube.com/watch?v=YOUR_VIDEO_ID">
+    <img src="https://img.youtube.com/vi/YOUR_VIDEO_ID/maxresdefault.jpg" width="100%" alt="TripRescue YouTube Demo"/>
+  </a>
 </p>
 
 TripRescue is an agentic AI-powered travel disruption recovery platform designed for high-stakes journeys. It goes beyond conventional travel chatbots, flight search tools, and booking aggregators by acting as an autonomous decision and recovery agent governed by authoritative deterministic constraint engines.
